@@ -134,6 +134,14 @@ a:hover {
   border-bottom-color: currentColor;
 }
 
+/* Placeholder links (no href yet, e.g. a DOI pending publication) render as plain muted text. */
+a:not([href]),
+a:not([href]):hover {
+  color: var(--fg-subtle);
+  border-bottom-color: transparent;
+  cursor: default;
+}
+
 /* Inline links inside running text stay distinguishable without color vision. */
 .lede a,
 .bio a,
